@@ -1,0 +1,77 @@
+.Div{
+    border: 2px solid blue;
+    height: 300px; width: 1000px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    margin-top: 20px;
+    
+}
+body{
+    background-color: blue;
+}
+.div{
+    border: 2px solid wheat;
+    width: 250px; height: 280px;
+    border-radius: 10px;
+    margin-top: 19px;position: relative;
+  
+}
+
+img{
+   
+    height: 150px; 
+    border-top: 10px;
+    width: 100%;
+    border-top-right-radius: 10px;
+   border-top-left-radius: 10px;
+}
+.p{
+ font-size: 11px;
+  color: azure;
+  padding-left: 10px;
+}
+p{
+
+}
+h4{
+    color: azure;
+    padding-left: 10px;
+}
+.xir{
+    border: 2px solid wheat;
+      width: 250px; height: 280px;
+    border-radius: 10px;
+    margin-left:555px ;
+    margin-top: 15px;
+}
+.input{
+    width: 240px; height: 30px;
+    border-radius: 10px;
+    background-color: blue;
+    color: wheat; 
+    margin-top: 10px;
+    border: 2px solid wheat;
+}
+
+.inpu2{
+   width: 240px;
+   border-radius: 10px;
+   background-color: blue;
+   color: wheat;
+   margin-top: 10px; 
+}
+.div h5{
+    position: absolute; 
+    top: -20px;
+    right: 5px;
+    padding: 5px;
+    background-color: aqua;
+    border-radius: 10px;
+}
+.submit{
+    width: 100%; height: 40px;
+    background-color: darkblue;
+    color: white;
+    margin-top: 5px;
+}
